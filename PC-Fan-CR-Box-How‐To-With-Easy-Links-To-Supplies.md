@@ -6,7 +6,7 @@ These are a little bit more involved to build than the typical MERV13 filter on 
 
 PC Fan CR boxes will be more expensive than a typical box fan + MERV13 filter, but may be worth it if you need a very quiet CR box. It basically blends into the background whereas box fan builds are very noticeable. 
 
-You should be able to build a 2-filter narrow footprint PC Fan CR Box for ~$95. (Or less, if you have some of the supplies already)
+You should be able to build a 2-filter, 5-fan narrow footprint PC Fan CR Box for ~$95. (Or less, if you have some of the supplies already)
 
 _[My notes below in brackets]_
 
