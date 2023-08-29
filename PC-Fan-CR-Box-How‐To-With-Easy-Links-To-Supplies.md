@@ -4,6 +4,10 @@ Hi, you're here because you want to build a super quiet PC Fan Corsi-Rosenthal B
 
 These are a little bit more involved to build than the typical MERV13 filter on a box fan, because of the PC fan power cables and different types and numerous brands of PC fans. My research led to the following for balancing cost with performance. The Amazon links are affiliate links, feel free to use or not. 
 
+PC Fan CR boxes will be more expensive than a typical box fan + MERV13 filter, but may be worth it if you need a very quiet CR box. It basically blends into the background whereas box fan builds are very noticeable. 
+
+You should be able to build a 2-filter narrow footprint PC Fan CR Box for ~$95. (Or less, if you have some of the supplies already)
+
 _[My notes below in brackets]_
 
 ## Supplies List: 
@@ -16,7 +20,10 @@ _[My notes below in brackets]_
 
 ### Foam board
 
-_[These can be found anywhere school or office supplies are sold, should be $1-3 per 20"x30" board.]_
+_[These can be found anywhere school or office supplies are sold, should be $1-3 per 20"x30" board. They are $3/ea from Walmart shipped, or $1/ea in-store. For a 10-pk bundle, see below.]_
+
+**Flipside Products - White Foam Board, 20" x 30", 10 Pack, 5mm Thick ($3.10/ea)**
+https://amzn.to/3qU4DlS
 
 ### Filters
 
