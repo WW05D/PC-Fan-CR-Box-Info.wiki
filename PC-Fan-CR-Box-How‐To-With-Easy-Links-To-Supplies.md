@@ -18,23 +18,50 @@ _[My notes below in brackets]_
 
 _[These can be found anywhere school or office supplies are sold, should be $1-3 per 20"x30" board.]_
 
+### Filters
+
+_[MERV13 filters are generally considered a good balance between cost, lower static pressure, and filtration performance. It can be counterintuitive, but we achieve better CADR (clean air delivery rate) / filtration with slightly lower level filtering filters at higher flow rates than a lower flow rate with higher level filters, because you are able to filter more air more quickly. Lower than MERV13 do not perform or do not filter out the particle sizes we want. Higher costs more and can result in higher static pressure and lower CADR.]_
+
+**3M Filtrete MPR2200 / MERV13 20"x25"x1" filters x2 (~$25/ea)**
+https://amzn.to/3KWVpw0
+
+**3M Filtrete MPR2200 / MERV13 20"x30"x1" filters x2 (~$27.50/ea)**
+https://amzn.to/3R0s0VA
+
+-[3M Filtrete filters are considered best-in-class and trustworthy. They are more expensive, however. Some brands do not perform up to spec, but 3M filters shouldn't have this problem. These are also available at hardware stores and Costco/big box stores. I personally did not go with Filtrete filters.]
+
+**BNX 20"x25"x"1" MERV13 filters**
+**x4 (~$13.30/ea)**
+https://amzn.to/45uBix8
+
+**x6 (~$10.60/ea)**
+https://amzn.to/47L4y4m
+
+**BNX 20"x30"x"1" MERV13 filters**
+**x6 (~$15/ea)**
+https://amzn.to/47MsYdX
+
+_[Of all the other brands available on Amazon, BNX should be reliable and perform to spec. They have a good reputation for their American-made KN95 and N95 respirators.]_
+
+**Tex-Air Filters 20"x20"x2" MERV13 Filters x4 (~$15/ea)**
+[http://](https://www.texairfilters.com/4-filter-corsi-rosenthal-box-merv-13-filters/)
+
+Note: 20"x30"x2" MERV13 also available for special order.
+
+_[This is Jim Rosenthal's company, of Corsi-Rosenthal fame. I suggest 20"x30"x2" for a larger but not too large size, and it should be close in cost to the 20"x20"x2" in the linked bundle. Special order by calling, you will need 2 filters per PC fan box.]_
+
 ### Duct tape
 
 _[Any kind of tape will do, really, you can even use colored tape for some flair. I used white duct tape because I am boring and like a minimal look. The one I used below:]_ 
 
 **Duck 1265015**
+
 1.88" x 20 yd Winking Tape, Single Roll, White
 https://amzn.to/3sxgKFM
 
 ### PC Fans
 
-_[These fans are pressure optimized and considered a good value for performance in the PC fan world, and are very quiet. _
-
-_The difference between the two options below is size, 120mm vs 140mm. Larger will probably give you slightly higher airflow. _
-
-_The air flow directions is out the side that has the protective cage. _
-
-_There is a slightly cheaper version of the same fans but they are not as easy to daisy chain and you’d have to buy an additional cable to connect the fans so it’s mostly a wash.]_
+_[These fans are pressure optimized to handle the static pressure from the filters and considered a good value for performance in the PC fan world, and are very quiet. The difference between the two options below is size, 120mm vs 140mm. Larger will probably give you slightly higher airflow. The fan's air flow direction is out the side that has the protective cage. There is a slightly cheaper version of the same fans but they are not as easy to daisy chain and you’d have to buy an additional cable to connect the fans so it’s mostly a wash.]_
 
 **Arctic P12 fans (5pk)**
 
