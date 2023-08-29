@@ -51,7 +51,7 @@ https://amzn.to/47MsYdX
 _[Of all the other brands available on Amazon, BNX should be reliable and perform to spec. They have a good reputation for their American-made KN95 and N95 respirators.]_
 
 **Tex-Air Filters 20"x20"x2" MERV13 Filters x4 (~$15/ea)**
-[http://](https://www.texairfilters.com/4-filter-corsi-rosenthal-box-merv-13-filters/)
+https://www.texairfilters.com/4-filter-corsi-rosenthal-box-merv-13-filters/
 
 Note: 20"x30"x2" MERV13 also available for special order.
 
