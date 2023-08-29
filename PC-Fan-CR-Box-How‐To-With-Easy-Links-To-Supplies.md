@@ -28,7 +28,7 @@ https://amzn.to/3KWVpw0
 **3M Filtrete MPR2200 / MERV13 20"x30"x1" filters x2 (~$27.50/ea)**
 https://amzn.to/3R0s0VA
 
--[3M Filtrete filters are considered best-in-class and trustworthy. They are more expensive, however. Some brands do not perform up to spec, but 3M filters shouldn't have this problem. These are also available at hardware stores and Costco/big box stores. I personally did not go with Filtrete filters.]
+_[3M Filtrete filters are considered best-in-class and trustworthy. They are more expensive, however. Some brands do not perform up to spec, but 3M filters shouldn't have this problem. These are also available at hardware stores and Costco/big box stores. I personally did not go with Filtrete filters.]_
 
 **BNX 20"x25"x"1" MERV13 filters**
 **x4 (~$13.30/ea)**
